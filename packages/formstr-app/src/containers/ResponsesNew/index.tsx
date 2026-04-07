@@ -493,7 +493,7 @@ export const Response = () => {
   const hasResponses = responses && responses.length > 0;
 
   return (
-    <div>
+    <div style={{ height: "100%", overflowY: "auto" }}>
       <SummaryStyle>
         <div className="summary-container">
           <Card>

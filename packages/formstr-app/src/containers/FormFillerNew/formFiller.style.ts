@@ -20,6 +20,8 @@ export default styled.div<{
 
   .filler-container {
     width: 100%;
+    height: 100%;
+    overflow-y: auto;
     ${({ $bgImage }) =>
     $bgImage
       ? `
@@ -33,7 +35,6 @@ export default styled.div<{
         `}
 
     position: relative;
-    min-height: 100dvh;
     display: flex;
     flex-direction: column;
 

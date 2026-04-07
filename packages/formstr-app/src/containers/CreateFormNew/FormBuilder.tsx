@@ -25,7 +25,7 @@ function FormBuilder() {
       $isOpen={isLeftMenuOpen}
       $isRightSettingsOpen={isRightSettingsOpen}
     >
-      <div style={{ display: "flex", maxWidth: "100vw" }}>
+      <div style={{ display: "flex", maxWidth: "100vw", height: "100%" }}>
         <Sidebar ref={leftSidebarRef} />
         <QuestionsList />
         <Settings ref={rightSidebarRef} />

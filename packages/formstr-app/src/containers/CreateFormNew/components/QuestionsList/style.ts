@@ -13,8 +13,9 @@ export default styled.div<{
   background-size: auto;
   padding-left: 32px;
   padding-right: 32px;
-  overflow: scroll;
-  height: calc(100dvh - 67px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  height: 100%;
   width: calc(100vw - 482px);
 
     .form-title {

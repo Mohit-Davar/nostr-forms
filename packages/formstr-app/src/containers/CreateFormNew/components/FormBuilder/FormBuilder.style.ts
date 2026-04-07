@@ -7,6 +7,6 @@ export default styled.div`
     padding-left: 2rem;
     padding-right: 2rem;
     overflow: scroll;
-    height: -webkit-calc(100vh - 85px); /* google, safari */
+    height: 100%;
   }
 `;

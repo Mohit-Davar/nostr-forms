@@ -14,21 +14,25 @@ import { CustomUrlForm } from "../../containers/FormFillerNew/CustomUrlForm";
 
 const withNostrHeaderWrapper = (Component, props) => {
   return (
-    <>
+    <div style={{ display: "flex", flexDirection: "column", height: "100vh", overflow: "hidden" }}>
       <NostrHeader selected="Create Form" />
-      <Component {...props} />
-    </>
+      <div style={{ flex: 1, minHeight: 0, overflow: "auto" }}>
+        <Component {...props} />
+      </div>
+    </div>
   );
 };
 
 const withNewCreateFormHeaderWrapper = (Component, props) => {
   return (
-    <>
+    <div style={{ display: "flex", flexDirection: "column", height: "100vh", overflow: "hidden" }}>
       <NewFormBuilderProvider>
         <CreateFormHeaderNew />
-        <Component {...props} />
+        <div style={{ flex: 1, minHeight: 0, overflow: "hidden" }}>
+          <Component {...props} />
+        </div>
       </NewFormBuilderProvider>
-    </>
+    </div>
   );
 };
 
@@ -89,7 +93,7 @@ function Routing() {
 
 const DeprecatedRoute = () => {
   return (
-    <div style={{ padding: "2rem", textAlign: "center" }}>
+    <div style={{ padding: "2rem", textAlign: "center", height: "100%", overflowY: "auto" }}>
       <h2>⚠️ Link Deprecated</h2>
       <p>
         This link is no longer supported.
